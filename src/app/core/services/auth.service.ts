@@ -7,7 +7,7 @@ import { LoginResponse } from '../models/login-response';
   providedIn: 'root',
 })
 export class AuthService {
-  private apiUrl = 'http://localhost:5006/api/auth';
+  private apiUrl = 'https://localhost:44389/api/auth';
 
   constructor(private http: HttpClient) {}
 

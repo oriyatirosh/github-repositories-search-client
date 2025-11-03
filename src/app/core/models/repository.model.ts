@@ -10,3 +10,14 @@ export interface Repository {
   description: string | null;
   owner: Owner;
 }
+export interface OwnerResponse {
+  Login: string;
+  AvatarUrl: string;
+}
+export interface RepositoryResponse {
+  Name: string;
+  FullName: string;
+  HtmlUrl: string;
+  Description: string | null;
+  Owner: OwnerResponse;
+}
